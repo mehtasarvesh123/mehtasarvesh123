@@ -99,10 +99,11 @@ def project_markdown(repositories) -> str:
         description = clean_cell(item.get("description"), 116) or "Project description not added yet"
         language = clean_cell(item.get("language")) or "Language not detected"
         stars = item.get("stargazers_count", 0)
+        stars_label = " · " + str(stars) + " stars" if stars else ""
         lines.append(
             "- **[" + name + "](" + item["html_url"] + ")**"
             + " · **" + language + "**"
-            + " · " + str(stars) + " stars"
+            + stars_label
             + " · updated " + date
             + "\n  " + description
         )
