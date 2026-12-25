@@ -99,7 +99,7 @@ A few projects that represent the kind of problems I enjoy working on.
 **Languages detected across public projects**
 
 <!-- AUTO-TECH-START -->
-![Jupyter Notebook](https://img.shields.io/badge/Jupyter%20Notebook-2%20repos-2563eb?style=flat-square) ![Python](https://img.shields.io/badge/Python-1%20repo-2563eb?style=flat-square) ![C++](https://img.shields.io/badge/C%2B%2B-1%20repo-2563eb?style=flat-square) ![Shell](https://img.shields.io/badge/Shell-1%20repo-2563eb?style=flat-square)
+![Jupyter Notebook](https://img.shields.io/badge/Jupyter%20Notebook-2%20repos-2563eb?style=flat-square) ![Shell](https://img.shields.io/badge/Shell-1%20repo-2563eb?style=flat-square) ![Python](https://img.shields.io/badge/Python-1%20repo-2563eb?style=flat-square) ![C++](https://img.shields.io/badge/C%2B%2B-1%20repo-2563eb?style=flat-square)
 
 <sub>Automatically counted from active, public, non-fork repositories. Repository language metadata is not a proficiency score.</sub>
 <!-- AUTO-TECH-END -->
@@ -109,16 +109,16 @@ A few projects that represent the kind of problems I enjoy working on.
 The list below refreshes automatically from my public repositories, excluding forks and this profile repository.
 
 <!-- AUTO-PROJECTS-START -->
-- **[paycycle-income-tracker](https://github.com/mehtasarvesh123/paycycle-income-tracker)** · **Python** · 0 stars · updated 2026-12-25
-  FinTech Pay-Cycle Income Tracker built with Flask and MySQL
-- **[Employee-Management-System](https://github.com/mehtasarvesh123/Employee-Management-System)** · **C++** · 0 stars · updated 2025-12-19
-  This project is a menu-driven Employee Management System implemented in C++ using Object-Oriented Programming…
-- **[Covid-19-Data-Visualization](https://github.com/mehtasarvesh123/Covid-19-Data-Visualization)** · **Jupyter Notebook** · 0 stars · updated 2025-12-19
-  Developed a Python-based analytics project utilizing real-world COVID-19 time series data from the Johns Hopkins…
-- **[Sales-Data-Analyzer-](https://github.com/mehtasarvesh123/Sales-Data-Analyzer-)** · **Jupyter Notebook** · 0 stars · updated 2025-12-17
-  The Sales Data Analyzer project involves developing a Python-based tool that processes raw sales data from a CSV…
-- **[Simple-Task-Scheduler](https://github.com/mehtasarvesh123/Simple-Task-Scheduler)** · **Shell** · 0 stars · updated 2025-11-17
+- **[Simple-Task-Scheduler](https://github.com/mehtasarvesh123/Simple-Task-Scheduler)** · **Shell** · updated 2026-12-25
   Run a command after a delay or at a specified time. Example: Schedule echo "Hello World" to run after 30 seconds.
+- **[paycycle-income-tracker](https://github.com/mehtasarvesh123/paycycle-income-tracker)** · **Python** · updated 2026-12-25
+  FinTech Pay-Cycle Income Tracker built with Flask and MySQL
+- **[Employee-Management-System](https://github.com/mehtasarvesh123/Employee-Management-System)** · **C++** · updated 2025-12-19
+  This project is a menu-driven Employee Management System implemented in C++ using Object-Oriented Programming…
+- **[Covid-19-Data-Visualization](https://github.com/mehtasarvesh123/Covid-19-Data-Visualization)** · **Jupyter Notebook** · updated 2025-12-19
+  Developed a Python-based analytics project utilizing real-world COVID-19 time series data from the Johns Hopkins…
+- **[Sales-Data-Analyzer-](https://github.com/mehtasarvesh123/Sales-Data-Analyzer-)** · **Jupyter Notebook** · updated 2025-12-17
+  The Sales Data Analyzer project involves developing a Python-based tool that processes raw sales data from a CSV…
 <!-- AUTO-PROJECTS-END -->
 
 ## 📊 GitHub at a glance
