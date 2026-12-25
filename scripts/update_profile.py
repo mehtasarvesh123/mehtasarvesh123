@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Refresh the generated project and technology sections in the profile README."""
+"""Refresh the generated project and language sections in the profile README."""
 
 from __future__ import annotations
 
@@ -14,8 +14,7 @@ from datetime import datetime
 
 USERNAME = os.getenv("GITHUB_USERNAME", "mehtasarvesh123")
 README_PATH = "README.md"
-PROJECT_LIMIT = 6
-
+PROJECT_LIMIT = 5
 PROJECT_START = "<!-- AUTO-PROJECTS-START -->"
 PROJECT_END = "<!-- AUTO-PROJECTS-END -->"
 TECH_START = "<!-- AUTO-TECH-START -->"
@@ -31,7 +30,6 @@ def github_get(url: str):
     token = os.getenv("GITHUB_TOKEN")
     if token:
         headers["Authorization"] = "Bearer " + token
-
     request = urllib.request.Request(url, headers=headers)
     try:
         with urllib.request.urlopen(request, timeout=30) as response:
@@ -60,14 +58,11 @@ def fetch_repositories():
     return repositories
 
 
-def clean_cell(value) -> str:
-    return (
-        str(value or "")
-        .replace("|", r"\|")
-        .replace("\r", " ")
-        .replace("\n", " ")
-        .strip()
-    )
+def clean_cell(value: str, limit: int | None = None) -> str:
+    text = str(value or "").replace("|", r"\\|").replace("\\r", " ").replace("\\n", " ").strip()
+    if limit and len(text) > limit:
+        text = text[: limit - 1].rsplit(" ", 1)[0] + "…"
+    return text
 
 
 def project_markdown(repositories) -> str:
@@ -86,94 +81,77 @@ def project_markdown(repositories) -> str:
     if not selected:
         return "_No public, non-fork projects found yet._"
 
-    lines = [
-        "| Project | Description | Primary language | Stars | Last pushed (UTC) |",
-        "|---|---|---:|---:|---:|",
-    ]
-
+    lines = []
     for item in selected:
         pushed = item.get("pushed_at") or item.get("updated_at")
         try:
-            pushed_date = datetime.fromisoformat(pushed.replace("Z", "+00:00")).date().isoformat()
+            date = datetime.fromisoformat(pushed.replace("Z", "+00:00")).date().isoformat()
         except (ValueError, AttributeError):
-            pushed_date = "—"
+            date = "date unavailable"
 
         name = clean_cell(item.get("name"))
-        description = clean_cell(item.get("description")) or "Description not added yet"
-        language = clean_cell(item.get("language")) or "—"
+        description = clean_cell(item.get("description"), 116) or "Project description not added yet"
+        language = clean_cell(item.get("language")) or "Language not detected"
         stars = item.get("stargazers_count", 0)
         lines.append(
-            "| [" + name + "](" + item["html_url"] + ") | "
-            + description + " | " + language + " | "
-            + str(stars) + " | " + pushed_date + " |"
+            "- **[" + name + "](" + item["html_url"] + ")**"
+            + " · `" + language + "`"
+            + " · " + str(stars) + " stars"
+            + " · updated " + date
+            + "\\n  " + description
         )
-
-    return "\n".join(lines)
+    return "\\n".join(lines)
 
 
 def technology_markdown(repositories) -> str:
     languages = Counter(
         item.get("language")
         for item in repositories
-        if not item.get("fork") and item.get("language")
+        if not item.get("fork")
+        and not item.get("archived")
+        and item.get("name", "").lower() != USERNAME.lower()
+        and item.get("language")
     )
-
     if not languages:
-        return "_Language data will appear when public repositories have detectable languages._"
+        return "_Language data will appear when public repositories have detectable primary languages._"
 
     badges = []
-    for language, count in languages.most_common(8):
+    for language, count in languages.most_common(6):
         slug = urllib.parse.quote(language, safe="")
         label = "repos" if count != 1 else "repo"
         badges.append(
             "![" + language + "](https://img.shields.io/badge/"
             + slug + "-" + str(count) + "%20" + label
-            + "-2563eb?style=for-the-badge)"
+            + "-2563eb?style=flat-square)"
         )
-
-    return "\n".join(badges) + (
-        "\n\n<sub>Counts are based on primary-language metadata in public, non-fork repositories; "
-        "they are not a measure of skill level.</sub>"
+    return " ".join(badges) + (
+        "\\n\\n<sub>Automatically counted from active, public, non-fork repositories. "
+        "Repository language metadata is not a proficiency score.</sub>"
     )
 
 
 def replace_section(content: str, start: str, end: str, replacement: str) -> str:
     start_index = content.find(start)
     end_index = content.find(end)
-
     if start_index == -1 or end_index == -1 or end_index < start_index:
         raise RuntimeError("Missing or invalid README markers: " + start + " / " + end)
-
     body_start = start_index + len(start)
-    return content[:body_start] + "\n" + replacement.strip() + "\n" + content[end_index:]
+    return content[:body_start] + "\\n" + replacement.strip() + "\\n" + content[end_index:]
 
 
 def main():
     if not os.path.isfile(README_PATH):
         raise RuntimeError("README.md was not found in the repository root.")
-
     repositories = fetch_repositories()
-
     with open(README_PATH, "r", encoding="utf-8") as file:
         content = file.read()
 
-    content = replace_section(
-        content, PROJECT_START, PROJECT_END, project_markdown(repositories)
-    )
-    content = replace_section(
-        content, TECH_START, TECH_END, technology_markdown(repositories)
-    )
+    content = replace_section(content, PROJECT_START, PROJECT_END, project_markdown(repositories))
+    content = replace_section(content, TECH_START, TECH_END, technology_markdown(repositories))
 
-    with open(README_PATH, "w", encoding="utf-8", newline="\n") as file:
+    with open(README_PATH, "w", encoding="utf-8", newline="\\n") as file:
         file.write(content)
-
-    print(
-        "Updated README using "
-        + str(len(repositories))
-        + " public repositories for "
-        + USERNAME
-        + "."
-    )
+    print("Updated profile from " + str(len(repositories)) + " public repositories.")
 
 
 if __name__ == "__main__":
