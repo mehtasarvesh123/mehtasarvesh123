@@ -63,9 +63,9 @@ def fetch_repositories():
 def clean_cell(value) -> str:
     return (
         str(value or "")
-        .replace("|", r"\\|")
-        .replace("\\r", " ")
-        .replace("\\n", " ")
+        .replace("|", r"\|")
+        .replace("\r", " ")
+        .replace("\n", " ")
         .strip()
     )
 
