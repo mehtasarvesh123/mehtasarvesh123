@@ -3,11 +3,12 @@ name: Refresh profile README
 on:
   workflow_dispatch:
   schedule:
-    # Checks hourly; scheduled runs can be delayed by GitHub during high load.
+    # Refresh repository metadata once an hour.
     - cron: "17 * * * *"
   push:
     branches: [main]
     paths:
+      - "README.md"
       - ".github/workflows/update-profile.yml"
       - "scripts/update_profile.py"
 
@@ -20,6 +21,8 @@ concurrency:
 
 jobs:
   update-readme:
+    # Avoid a loop when this workflow itself commits generated README changes.
+    if: github.actor != 'github-actions[bot]'
     runs-on: ubuntu-latest
     steps:
       - name: Check out profile repository
@@ -30,7 +33,7 @@ jobs:
         with:
           python-version: "3.12"
 
-      - name: Refresh projects and technology snapshot
+      - name: Refresh projects and language snapshot
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           GITHUB_USERNAME: mehtasarvesh123
