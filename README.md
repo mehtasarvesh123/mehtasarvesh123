@@ -31,10 +31,10 @@ I like building useful software, exploring intelligent systems, and turning idea
 This snapshot is generated from the primary languages detected in my public repositories. It reflects repository metadata, not a proficiency ranking.
 
 <!-- AUTO-TECH-START -->
-![Python](https://img.shields.io/badge/Python-2%20repos-2563eb?style=for-the-badge)
 ![Jupyter Notebook](https://img.shields.io/badge/Jupyter%20Notebook-2%20repos-2563eb?style=for-the-badge)
-![C++](https://img.shields.io/badge/C%2B%2B-1%20repo-2563eb?style=for-the-badge)
 ![Shell](https://img.shields.io/badge/Shell-1%20repo-2563eb?style=for-the-badge)
+![C++](https://img.shields.io/badge/C%2B%2B-1%20repo-2563eb?style=for-the-badge)
+![Python](https://img.shields.io/badge/Python-1%20repo-2563eb?style=for-the-badge)
 
 <sub>Counts are based on primary-language metadata in public, non-fork repositories; they are not a measure of skill level.</sub>
 <!-- AUTO-TECH-END -->
