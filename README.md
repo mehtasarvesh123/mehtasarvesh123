@@ -28,18 +28,30 @@ I like building useful software, exploring intelligent systems, and turning idea
 - 🌱 Continuously learning, experimenting, and improving through hands-on projects.
 - 🤝 Open to collaborating on interesting software, AI/ML, and data-focused work.
 
-## 🧰 Technologies across my repositories
+## 🧰 Languages, libraries & tools
 
-This snapshot is generated from the primary languages detected in my public repositories. It reflects repository metadata, not a proficiency ranking.
+<p align="center">
+  <strong>Programming languages</strong><br/>
+  <img src="https://skillicons.dev/icons?i=python,cpp,bash&theme=dark" alt="Python, C++ and Bash icons" />
+</p>
 
-<!-- AUTO-TECH-START -->
-![Python](https://img.shields.io/badge/Python-2%20repos-2563eb?style=for-the-badge)
-![Jupyter Notebook](https://img.shields.io/badge/Jupyter%20Notebook-2%20repos-2563eb?style=for-the-badge)
-![C++](https://img.shields.io/badge/C%2B%2B-1%20repo-2563eb?style=for-the-badge)
-![Shell](https://img.shields.io/badge/Shell-1%20repo-2563eb?style=for-the-badge)
+<p align="center">
+  <strong>Data science & visualization libraries</strong><br/><br/>
+  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas" />
+  <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy" />
+  <img src="https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge&logo=python&logoColor=white" alt="Matplotlib" />
+  <img src="https://img.shields.io/badge/Seaborn-4C72B0?style=for-the-badge&logo=python&logoColor=white" alt="Seaborn" />
+</p>
 
-<sub>Counts are based on primary-language metadata in public, non-fork repositories; they are not a measure of skill level.</sub>
-<!-- AUTO-TECH-END -->
+<p align="center">
+  <strong>Frameworks, databases & developer tools</strong><br/><br/>
+  <img src="https://skillicons.dev/icons?i=flask,mysql,git,github&theme=dark" alt="Flask, MySQL, Git and GitHub icons" />
+  <br/><br/>
+  <img src="https://img.shields.io/badge/Google_Colab-F9AB00?style=for-the-badge&logo=googlecolab&logoColor=black" alt="Google Colab" />
+  <img src="https://img.shields.io/badge/Render-46E3B7?style=for-the-badge&logo=render&logoColor=black" alt="Render" />
+</p>
+
+<sub>These visuals reflect technologies documented in my public projects; they are not intended as a formal proficiency ranking.</sub>
 
 ## 🚀 Recently updated projects
 
