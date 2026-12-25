@@ -5,11 +5,13 @@
 
 <div align="center">
 
-# Hi, I'm Sarvesh Mehta 👋
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1d4ed8,100:06b6d4&height=220&section=header&text=Sarvesh%20Mehta&fontSize=48&fontColor=ffffff&animation=twinkling&fontAlignY=36&desc=AI%2FML%20%7C%20Software%20Development%20%7C%20Data%20Analytics&descAlignY=58&descSize=17" width="100%" alt="Animated blue gradient banner with Sarvesh Mehta's name" />
 
-### Computer Science & Engineering · AI/ML · Software Development
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2800&pause=900&color=38BDF8&center=true&vCenter=true&width=680&lines=Computer+Science+%26+Engineering+Student;Exploring+AI%2FML+and+Data+Analytics;Building+Useful+Software+and+Products;Always+Learning%2C+Always+Building" alt="Animated typing introduction" />
 
+<p>
 I like building useful software, exploring intelligent systems, and turning ideas into working projects.
+</p>
 
 [![GitHub followers](https://img.shields.io/github/followers/mehtasarvesh123?style=for-the-badge&logo=github&label=Followers&color=181717)](https://github.com/mehtasarvesh123?tab=followers)
 [![Profile views](https://komarev.com/ghpvc/?username=mehtasarvesh123&style=for-the-badge&color=2563eb)](https://github.com/mehtasarvesh123)
@@ -65,6 +67,20 @@ This section automatically showcases up to six of my most recently pushed, non-f
 
 </div>
 
+## 🐍 Contribution activity
+
+<div align="center">
+
+The snake below is generated from my GitHub contribution graph and refreshed automatically every day.
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mehtasarvesh123/mehtasarvesh123/output/github-contribution-grid-snake-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/mehtasarvesh123/mehtasarvesh123/output/github-contribution-grid-snake.svg">
+  <img alt="Animated snake moving across my GitHub contribution graph" src="https://raw.githubusercontent.com/mehtasarvesh123/mehtasarvesh123/output/github-contribution-grid-snake.svg" width="100%">
+</picture>
+
+</div>
+
 ## 🤝 Let's connect
 
 - GitHub: [@mehtasarvesh123](https://github.com/mehtasarvesh123)
@@ -75,5 +91,11 @@ This section automatically showcases up to six of my most recently pushed, non-f
 <div align="center">
 
 *Thanks for visiting — explore a project, share feedback, or connect!*
+
+</div>
+
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:06b6d4,50:1d4ed8,100:0f172a&height=110&section=footer&animation=twinkling" width="100%" alt="Animated blue gradient footer" />
 
 </div>
