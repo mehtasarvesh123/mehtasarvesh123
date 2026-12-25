@@ -109,6 +109,8 @@ A few projects that represent the kind of problems I enjoy working on.
 The list below refreshes automatically from my public repositories, excluding forks and this profile repository.
 
 <!-- AUTO-PROJECTS-START -->
+- **[Sales-Data-Analyzer-](https://github.com/mehtasarvesh123/Sales-Data-Analyzer-)** · **Jupyter Notebook** · updated 2026-12-25
+  The Sales Data Analyzer project involves developing a Python-based tool that processes raw sales data from a CSV…
 - **[Simple-Task-Scheduler](https://github.com/mehtasarvesh123/Simple-Task-Scheduler)** · **Shell** · updated 2026-12-25
   Run a command after a delay or at a specified time. Example: Schedule echo "Hello World" to run after 30 seconds.
 - **[paycycle-income-tracker](https://github.com/mehtasarvesh123/paycycle-income-tracker)** · **Python** · updated 2026-12-25
@@ -117,8 +119,6 @@ The list below refreshes automatically from my public repositories, excluding fo
   This project is a menu-driven Employee Management System implemented in C++ using Object-Oriented Programming…
 - **[Covid-19-Data-Visualization](https://github.com/mehtasarvesh123/Covid-19-Data-Visualization)** · **Jupyter Notebook** · updated 2025-12-19
   Developed a Python-based analytics project utilizing real-world COVID-19 time series data from the Johns Hopkins…
-- **[Sales-Data-Analyzer-](https://github.com/mehtasarvesh123/Sales-Data-Analyzer-)** · **Jupyter Notebook** · updated 2025-12-17
-  The Sales Data Analyzer project involves developing a Python-based tool that processes raw sales data from a CSV…
 <!-- AUTO-PROJECTS-END -->
 
 ## 📊 GitHub at a glance
