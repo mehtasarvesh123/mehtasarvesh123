@@ -16,6 +16,9 @@
   <a href="https://github.com/mehtasarvesh123">
     <img src="https://img.shields.io/badge/Connect-GitHub-111827?style=for-the-badge&logo=github&logoColor=white" alt="Connect on GitHub" />
   </a>
+  <a href="https://www.linkedin.com/in/sarvesh-mehta-714962310/">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Connect on LinkedIn" />
+  </a>
 </p>
 
 </div>
@@ -141,6 +144,7 @@ The list below refreshes automatically from my public repositories, excluding fo
 
 I'm happy to connect with developers, students and teams working on interesting software and AI/data problems.
 
+- **LinkedIn:** [Connect with me](https://www.linkedin.com/in/sarvesh-mehta-714962310/)
 - **GitHub:** [@mehtasarvesh123](https://github.com/mehtasarvesh123)
 - **Projects:** [Browse my public repositories](https://github.com/mehtasarvesh123?tab=repositories)
 
