@@ -53,6 +53,13 @@ I like building useful software, exploring intelligent systems, and turning idea
 
 <sub>These visuals reflect technologies documented in my public projects; they are not intended as a formal proficiency ranking.</sub>
 
+<sub>Repository language snapshot (automatically refreshed):</sub>
+
+<!-- AUTO-TECH-START -->
+_Language counts will refresh automatically._
+<!-- AUTO-TECH-END -->
+
+
 ## 🚀 Recently updated projects
 
 This section automatically showcases up to six of my most recently pushed, non-fork public repositories.
