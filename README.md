@@ -31,7 +31,12 @@ I like building useful software, exploring intelligent systems, and turning idea
 This snapshot is generated from the primary languages detected in my public repositories. It reflects repository metadata, not a proficiency ranking.
 
 <!-- AUTO-TECH-START -->
-_Language snapshot will be populated by the first automated run._
+![Python](https://img.shields.io/badge/Python-2%20repos-2563eb?style=for-the-badge)
+![Jupyter Notebook](https://img.shields.io/badge/Jupyter%20Notebook-2%20repos-2563eb?style=for-the-badge)
+![C++](https://img.shields.io/badge/C%2B%2B-1%20repo-2563eb?style=for-the-badge)
+![Shell](https://img.shields.io/badge/Shell-1%20repo-2563eb?style=for-the-badge)
+
+<sub>Counts are based on primary-language metadata in public, non-fork repositories; they are not a measure of skill level.</sub>
 <!-- AUTO-TECH-END -->
 
 ## 🚀 Recently updated projects
@@ -39,7 +44,13 @@ _Language snapshot will be populated by the first automated run._
 This section automatically showcases up to six of my most recently pushed, non-fork public repositories.
 
 <!-- AUTO-PROJECTS-START -->
-_Project showcase will be populated by the first automated run._
+| Project | Description | Primary language | Stars | Last pushed (UTC) |
+|---|---|---:|---:|---:|
+| [paycycle-income-tracker](https://github.com/mehtasarvesh123/paycycle-income-tracker) | FinTech Pay-Cycle Income Tracker built with Flask and MySQL | Python | 0 | 2026-12-25 |
+| [Employee-Management-System](https://github.com/mehtasarvesh123/Employee-Management-System) | This project is a menu-driven Employee Management System implemented in C++ using Object-Oriented Programming (OOP) concepts such as inheritance, polymorphism, abstraction, and virtual functions | C++ | 0 | 2025-12-19 |
+| [Covid-19-Data-Visualization](https://github.com/mehtasarvesh123/Covid-19-Data-Visualization) | Developed a Python-based analytics project utilizing real-world COVID-19 time series data from the Johns Hopkins University repository. The project explored daily confirmed global cases, performed country-wise analysis, and produced insightful visualizations. | Jupyter Notebook | 0 | 2025-12-19 |
+| [Sales-Data-Analyzer-](https://github.com/mehtasarvesh123/Sales-Data-Analyzer-) | The Sales Data Analyzer project involves developing a Python-based tool that processes raw sales data from a CSV file and generates a cleaned dataset, summary analytics, and an exportable report. The solution should use Pandas for data wrangling and NumPy for numerical computation. | Jupyter Notebook | 0 | 2025-12-17 |
+| [Simple-Task-Scheduler](https://github.com/mehtasarvesh123/Simple-Task-Scheduler) | Run a command after a delay or at a specified time. Example: Schedule echo "Hello World" to run after 30 seconds. | Shell | 0 | 2025-11-17 |
 <!-- AUTO-PROJECTS-END -->
 
 ## 📊 GitHub activity
