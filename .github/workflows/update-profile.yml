@@ -3,8 +3,8 @@ name: Refresh profile README
 on:
   workflow_dispatch:
   schedule:
-    # Runs every 12 hours; scheduled runs can be delayed by GitHub during high load.
-    - cron: "17 */12 * * *"
+    # Checks hourly; scheduled runs can be delayed by GitHub during high load.
+    - cron: "17 * * * *"
   push:
     branches: [main]
     paths:
