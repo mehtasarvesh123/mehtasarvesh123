@@ -59,7 +59,13 @@ def fetch_repositories():
 
 
 def clean_cell(value: str, limit: int | None = None) -> str:
-    text = str(value or "").replace("|", r"\\|").replace("\\r", " ").replace("\\n", " ").strip()
+    text = (
+        str(value or "")
+        .replace("|", r"\|")
+        .replace("\r", " ")
+        .replace("\n", " ")
+        .strip()
+    )
     if limit and len(text) > limit:
         text = text[: limit - 1].rsplit(" ", 1)[0] + "…"
     return text
@@ -95,12 +101,12 @@ def project_markdown(repositories) -> str:
         stars = item.get("stargazers_count", 0)
         lines.append(
             "- **[" + name + "](" + item["html_url"] + ")**"
-            + " · `" + language + "`"
+            + " · **" + language + "**"
             + " · " + str(stars) + " stars"
             + " · updated " + date
-            + "\\n  " + description
+            + "\n  " + description
         )
-    return "\\n".join(lines)
+    return "\n".join(lines)
 
 
 def technology_markdown(repositories) -> str:
@@ -125,7 +131,7 @@ def technology_markdown(repositories) -> str:
             + "-2563eb?style=flat-square)"
         )
     return " ".join(badges) + (
-        "\\n\\n<sub>Automatically counted from active, public, non-fork repositories. "
+        "\n\n<sub>Automatically counted from active, public, non-fork repositories. "
         "Repository language metadata is not a proficiency score.</sub>"
     )
 
@@ -136,21 +142,27 @@ def replace_section(content: str, start: str, end: str, replacement: str) -> str
     if start_index == -1 or end_index == -1 or end_index < start_index:
         raise RuntimeError("Missing or invalid README markers: " + start + " / " + end)
     body_start = start_index + len(start)
-    return content[:body_start] + "\\n" + replacement.strip() + "\\n" + content[end_index:]
+    return content[:body_start] + "\n" + replacement.strip() + "\n" + content[end_index:]
 
 
 def main():
     if not os.path.isfile(README_PATH):
         raise RuntimeError("README.md was not found in the repository root.")
+
     repositories = fetch_repositories()
     with open(README_PATH, "r", encoding="utf-8") as file:
         content = file.read()
 
-    content = replace_section(content, PROJECT_START, PROJECT_END, project_markdown(repositories))
-    content = replace_section(content, TECH_START, TECH_END, technology_markdown(repositories))
+    content = replace_section(
+        content, PROJECT_START, PROJECT_END, project_markdown(repositories)
+    )
+    content = replace_section(
+        content, TECH_START, TECH_END, technology_markdown(repositories)
+    )
 
-    with open(README_PATH, "w", encoding="utf-8", newline="\\n") as file:
+    with open(README_PATH, "w", encoding="utf-8", newline="\n") as file:
         file.write(content)
+
     print("Updated profile from " + str(len(repositories)) + " public repositories.")
 
 
