@@ -1,0 +1,50 @@
+name: Refresh profile README
+
+on:
+  workflow_dispatch:
+  schedule:
+    # Runs every 12 hours; scheduled runs can be delayed by GitHub during high load.
+    - cron: "17 */12 * * *"
+  push:
+    branches: [main]
+    paths:
+      - ".github/workflows/update-profile.yml"
+      - "scripts/update_profile.py"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: refresh-profile-readme
+  cancel-in-progress: true
+
+jobs:
+  update-readme:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out profile repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Refresh projects and technology snapshot
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GITHUB_USERNAME: mehtasarvesh123
+        run: python scripts/update_profile.py
+
+      - name: Commit README only when content changed
+        run: |
+          if git diff --quiet -- README.md; then
+            echo "README is already up to date."
+            exit 0
+          fi
+
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add README.md
+          git commit -m "chore: refresh profile README"
+          git push
